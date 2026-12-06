@@ -12,6 +12,18 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Narwal integration, created from the Gladys JavaScript template.
+- Narwal cloud client (sign-in, robot list, status, commands), one Gladys device per robot with battery, state, cleaning and return-to-dock features.
+- Scene triggers `cleaning_finished` and `robot_error`, scene actions `start_cleaning`, `return_to_dock` and `locate_robot`, and the `robot` dashboard widget.
+- "Test the connection" configuration action.
+- Descriptions and texts in English, French, German and Spanish, documentation in the four languages, new cover image.
+
+### Changed
+
+- The Narwal cloud API is not public: the endpoints the client expects are documented in `src/narwal/client.js` and the API address is a setting.
+- SDK `@gladysassistant/integration-sdk` checked: 0.16.1 is already the latest release.
+
+### Removed
+
+- The template demo devices, the Open-Meteo weather example and their tests, manifest entries and documentation.
 
 [Unreleased]: https://github.com/gboulvin/gladys-narwal/commits/main

@@ -1,20 +1,26 @@
 # Narwal
 
-Narwal robot vacuums and mops
+Control your Narwal robot vacuums and mops from Gladys, through the Narwal cloud.
 
 ## Installation
 
-1. In Gladys, open **Integrations**, then the external integrations store.
-2. Search for **Narwal** and click **Install**.
-3. Wait for the container to start: the integration shows up in the list.
+In Gladys, open **Integrations**, then the external integrations store, search for **Narwal** and click **Install**.
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+Fill in the email and password of your Narwal app account and the HTTPS address of the Narwal cloud API, then use **Test the connection**. The robots of the account are published as devices: add them from the discovery tab.
 
-## Usage
+## Devices
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+Each robot has four features: battery (%), state (idle, cleaning, paused, returning, docked, error), cleaning (1 start / 0 pause) and return to dock. Robots are refreshed every minute.
+
+## Scenes and dashboards
+
+Triggers: **Cleaning finished** and **Robot error** (with the error text). Actions: **Start cleaning**, **Return to dock**, **Locate the robot**, each returning `done`. Widget **Narwal robot**: live battery, state and Start / Dock / Locate buttons for the robot chosen in its settings.
+
+## Limits
+
+Only the cloud is used: Narwal publishes no public API, and local control is not implemented. The cloud address is therefore a setting, and the exchanged payloads must be checked against the real service. The integration works worldwide.
 
 ## Help
 
