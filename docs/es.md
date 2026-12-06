@@ -1,21 +1,27 @@
 # Narwal
 
-Integración de Narwal para Gladys Assistant.
+Controla tus robots aspiradores y fregadores Narwal desde Gladys, a través de la nube de Narwal.
 
 ## Instalación
 
-1. En Gladys, abra **Integraciones** y luego la tienda de integraciones externas.
-2. Busque **Narwal** y haga clic en **Instalar**.
-3. Espere a que el contenedor arranque: la integración aparece en la lista.
+En Gladys, abre **Integraciones**, luego la tienda de integraciones externas, busca **Narwal** y haz clic en **Instalar**.
 
 ## Configuración
 
-Abra la pestaña **Configuración** de la integración y rellene los campos solicitados. Cada campo se explica directamente en la pantalla. Guarde: la integración se conecta y muestra su estado.
+Introduce el correo y la contraseña de tu cuenta de la app Narwal y la dirección HTTPS de la API de la nube de Narwal, y usa **Probar la conexión**. Los robots de la cuenta se publican como dispositivos: añádelos desde la pestaña de descubrimiento.
 
-## Uso
+## Dispositivos
 
-Los dispositivos encontrados por la integración aparecen en Gladys. Puede añadirlos a sus paneles y usarlos en sus escenas.
+Cada robot tiene cuatro funciones: batería (%), estado (en espera, limpiando, en pausa, volviendo a la base, en la base, error), limpieza (1 iniciar / 0 pausa) y volver a la base. Los robots se actualizan cada minuto.
+
+## Escenas y paneles
+
+Disparadores: **Limpieza terminada** y **Error del robot** (con el texto del error). Acciones: **Iniciar limpieza**, **Volver a la base**, **Localizar el robot**, cada una devuelve `done`. Widget **Robot Narwal**: batería en directo, estado y botones Iniciar / Base / Localizar para el robot elegido en sus ajustes.
+
+## Límites
+
+Solo se usa la nube: Narwal no publica una API pública y el control local no está implementado. Por eso la dirección de la nube es un ajuste y los intercambios deben comprobarse con el servicio real. La integración funciona en todo el mundo.
 
 ## Ayuda
 
-¿Una pregunta o un problema? Pregunte en el [foro de la comunidad Gladys](https://community.gladysassistant.com) o abra un issue en el [repositorio de GitHub](https://github.com/gboulvin/gladys-narwal/issues).
+¿Una pregunta o un problema? Pregunta en el [foro de la comunidad Gladys](https://community.gladysassistant.com) o abre una incidencia en el [repositorio de GitHub](https://github.com/gboulvin/gladys-narwal/issues).
